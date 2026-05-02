@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Vox et Veritas - Newsletter</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      background: #1e1e1e;
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+      width: 300px;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 5px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px;
+      width: 100%;
+      background: #e63946;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #ff4d5a;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Vox et Veritas</h1>
+    <p>Inscris-toi à notre newsletter</p>
+    <form onsubmit="subscribe(event)">
+      <input type="email" placeholder="Ton email" required>
+      <button type="submit">S'abonner</button>
+    </form>
+    <p id="message"></p>
+  </div>
+
+  <script>
+    function subscribe(event) {
+      event.preventDefault();
+      document.getElementById("message").innerText = "Merci pour ton inscription !";
+    }
+  </script>
+</body>
+</html>
